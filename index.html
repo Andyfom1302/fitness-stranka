@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Product Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+<body>
+  <header id="header">
+    <img id="header-img" src="images/logo.png" alt="FitJourney logo">
+    <nav id="nav-bar">
+      <a class="nav-link active" href="#features">Features</a>
+      <a class="nav-link active" href="#how-it-works">How It Works</a>
+      <a class="nav-link active" href="#pricing">Pricing</a>
+
+    </nav>
+    </header>
+   <section class="hero"> 
+    <h1>Build Confidence. Build Strength.</h1>
+    <form id="form" action="https://www.freecodecamp.org/email-submit">
+      <input id="email" type="email" name="email" placeholder="Enter your email adress" required>
+      <input type="submit" id="submit">
+    </form>
+  </section>
+  <section id="features">
+    <h2>Premium Workouts</h2>
+  <p>Our fitness app provides step-by-step workouts designed for all levels, helping you build strength and confidence safely.</p>
+  </section>
+  <section id="how-it-works">
+    <h2>How It Works</h2>
+ <div class="step">   
+  <h3>Step 1 - Sign Up</h3>
+  <p>Create your free account to start your fitness journey and access personalized plans.</p>
+  </div>
+<div class="step">
+  <h3>Step 2 - Choose Your Plan</h3>
+  <p>Select a plan that fits your goals and schedule. Beginner, Intermediate, or Advanced options available.</p>
+</div>
+<div class="step">
+ <h3>Step 3 - Start Training</h3>
+  <p>Follow the daily workouts, track your progress, and see your strength and confidence grow!</p>
+</div>
+  <iframe id="video"
+  src="https://www.youtube.com/embed/YA4kNBMx5bA"
+  title="Fitness Intro Video"
+  width="560"
+  height="310"
+  frameborder="0"
+  allowfullscreen>
+  </iframe>
+  </section>
+  <section id="pricing">
+    <div class="package">
+      <h3>Beginner Plan</h3>
+      <p class="price">$20 / month</p>
+      <ul>
+        <li>Step-by-step workouts</li>
+        <li>Basic nutrition guide</li>
+        <li>Progress tracking</li>
+      </ul>
+      <input type="button" value="Select">
+    </div>
+    <div class="package">
+      <h3>Intermediate Plan</h3>
+      <p class="price">$40 / month</p>
+      <ul>
+        <li>All Beginner features</li>
+        <li>Advanced workouts</li>
+        <li>Meal planning</li>
+      </ul>
+      <input type="button" value="Select">
+    </div>
+    <div class="package">
+      <h3>Advanced Plan</h3>
+      <p class="price">$60 / month</p>
+      <ul>
+        <li>All Intermediate features</li>
+        <li>Personal coaching</li>
+        <li>Custom fitness plan</li>
+      </ul>
+      <input type="button" value="Select">
+    </div>
+  </section>
+
+</body>
+
+</html>
